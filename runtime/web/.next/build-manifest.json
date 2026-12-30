@@ -7,9 +7,9 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/zIdk634lmcRYPTGS-Dzmo/_buildManifest.js",
-    "static/zIdk634lmcRYPTGS-Dzmo/_ssgManifest.js",
-    "static/zIdk634lmcRYPTGS-Dzmo/_clientMiddlewareManifest.js"
+    "static/jvOmlFEU0-Uq9_caA298O/_buildManifest.js",
+    "static/jvOmlFEU0-Uq9_caA298O/_ssgManifest.js",
+    "static/jvOmlFEU0-Uq9_caA298O/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/1cf2r6fq-1jk-.js",
@@ -285,6 +285,17 @@
       ]
     },
     "/developers/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/download/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
         "static/chunks/1e61q65_q5ez7.js",
