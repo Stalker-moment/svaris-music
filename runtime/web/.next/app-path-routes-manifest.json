@@ -22,8 +22,11 @@
   "/app/stats/page": "/app/stats",
   "/app/sync/page": "/app/sync",
   "/app/track/[id]/page": "/app/track/[id]",
+  "/apple-icon.png/route": "/apple-icon.png",
   "/developers/page": "/developers",
+  "/icon.png/route": "/icon.png",
   "/login/page": "/login",
+  "/manifest.webmanifest/route": "/manifest.webmanifest",
   "/oauth/authorize/page": "/oauth/authorize",
   "/page": "/"
 }
