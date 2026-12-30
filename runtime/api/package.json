@@ -1,0 +1,16 @@
+{
+  "name": "svaris-api-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun index.js"
+  },
+  "dependencies": {
+    "hono": "^4.7.4",
+    "jose": "^6.0.10",
+    "postgres": "^3.4.5",
+    "youtubei.js": "^18.3.0",
+    "zod": "^3.24.2"
+  }
+}

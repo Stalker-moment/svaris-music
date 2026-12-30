@@ -1,0 +1,3 @@
+module.exports=[60455,a=>{"use strict";let b=(0,a.i(12693).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/apps/web/src/app/developers/page.tsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/apps/web/src/app/developers/page.tsx","default");a.s(["default",0,b])},88818,a=>{"use strict";var b=a.i(60455);a.n(b)},28599,function(a){a.n(a.i(88818))}];
+
+//# sourceMappingURL=apps_web_src_app_developers_page_tsx_0l5b8bkrmx_l5._.js.map

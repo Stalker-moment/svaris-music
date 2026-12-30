@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/oauth/layout,_N_T_/oauth/authorize/layout,_N_T_/oauth/authorize/page,_N_T_/oauth/authorize"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/oauth/authorize/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/1e71ffb79d178eabf9ab0b0ac1f4da5c06a81015c07c531f9c1ee3f0f34e0f08/$/oauth/authorize",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/oauth/authorize/page"
+    },
+    "isFallback": false
+  }
+}

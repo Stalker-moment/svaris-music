@@ -1,0 +1,9 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/app/page": "/app",
+  "/developers/page": "/developers",
+  "/login/page": "/login",
+  "/oauth/authorize/page": "/oauth/authorize",
+  "/page": "/"
+}
