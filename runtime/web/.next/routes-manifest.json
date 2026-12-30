@@ -21,7 +21,72 @@
     "afterFiles": [],
     "fallback": []
   },
-  "dynamicRoutes": [],
+  "dynamicRoutes": [
+    {
+      "page": "/app/album/[id]",
+      "regex": "^/app/album/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/album/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/artist/[id]",
+      "regex": "^/app/artist/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/artist/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/category/[slug]",
+      "regex": "^/app/category/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/app/category/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/collab/[code]",
+      "regex": "^/app/collab/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcode": "nxtPcode"
+      },
+      "namedRegex": "^/app/collab/(?<nxtPcode>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/collection/[id]",
+      "regex": "^/app/collection/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/collection/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/jam/[code]",
+      "regex": "^/app/jam/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPcode": "nxtPcode"
+      },
+      "namedRegex": "^/app/jam/(?<nxtPcode>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/playlist/[id]",
+      "regex": "^/app/playlist/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/playlist/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/track/[id]",
+      "regex": "^/app/track/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/track/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
   "staticRoutes": [
     {
       "page": "/",
@@ -46,6 +111,78 @@
       "regex": "^/app(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/app(?:/)?$"
+    },
+    {
+      "page": "/app/blend",
+      "regex": "^/app/blend(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/blend(?:/)?$"
+    },
+    {
+      "page": "/app/history",
+      "regex": "^/app/history(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/history(?:/)?$"
+    },
+    {
+      "page": "/app/jam",
+      "regex": "^/app/jam(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/jam(?:/)?$"
+    },
+    {
+      "page": "/app/library",
+      "regex": "^/app/library(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/library(?:/)?$"
+    },
+    {
+      "page": "/app/liked",
+      "regex": "^/app/liked(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/liked(?:/)?$"
+    },
+    {
+      "page": "/app/lyrics",
+      "regex": "^/app/lyrics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/lyrics(?:/)?$"
+    },
+    {
+      "page": "/app/offline",
+      "regex": "^/app/offline(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/offline(?:/)?$"
+    },
+    {
+      "page": "/app/queue",
+      "regex": "^/app/queue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/queue(?:/)?$"
+    },
+    {
+      "page": "/app/search",
+      "regex": "^/app/search(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/search(?:/)?$"
+    },
+    {
+      "page": "/app/settings",
+      "regex": "^/app/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/settings(?:/)?$"
+    },
+    {
+      "page": "/app/stats",
+      "regex": "^/app/stats(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/stats(?:/)?$"
+    },
+    {
+      "page": "/app/sync",
+      "regex": "^/app/sync(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/sync(?:/)?$"
     },
     {
       "page": "/developers",

@@ -1,0 +1,3 @@
+{
+  "/app/album/[id]/page": "app/app/album/[id]/page.js"
+}

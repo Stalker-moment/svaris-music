@@ -1,0 +1,3 @@
+{
+  "/app/category/[slug]/page": "app/app/category/[slug]/page.js"
+}

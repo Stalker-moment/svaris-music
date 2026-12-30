@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/app/layout,_N_T_/app/blend/layout,_N_T_/app/blend/page,_N_T_/app/blend"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/app/blend/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/737880743c33117d1ff22617b40df674809946c289e1a9d22645d316a22119da/$/app/blend",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/app/blend/page"
+    },
+    "isFallback": false
+  }
+}

@@ -7,15 +7,15 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/gdya9LY6xFoIF0y6TBVdG/_buildManifest.js",
-    "static/gdya9LY6xFoIF0y6TBVdG/_ssgManifest.js",
-    "static/gdya9LY6xFoIF0y6TBVdG/_clientMiddlewareManifest.js"
+    "static/-dx9MvUIvzqeWGE0SdccB/_buildManifest.js",
+    "static/-dx9MvUIvzqeWGE0SdccB/_ssgManifest.js",
+    "static/-dx9MvUIvzqeWGE0SdccB/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/1cf2r6fq-1jk-.js",
-    "static/chunks/3sy1wlnzdolob.js",
-    "static/chunks/43twmnu3j48jl.js",
-    "static/chunks/04kbs-4gbt44i.js",
+    "static/chunks/1e61q65_q5ez7.js",
+    "static/chunks/2t1cdfjwfqh_6.js",
+    "static/chunks/1vxhwtlh83qbk.js",
     "static/chunks/turbopack-2lihmh2pdnr2x.js"
   ],
   "rootMainFilesTree": {},
@@ -23,9 +23,9 @@
     "/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769
@@ -34,9 +34,9 @@
     "/_not-found/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769
@@ -45,9 +45,9 @@
     "/_global-error/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769
@@ -56,9 +56,229 @@
     "/app/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/album/[id]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/artist/[id]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/blend/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/category/[slug]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/collab/[code]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/collection/[id]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/history/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/jam/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/jam/[code]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/library/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/liked/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/lyrics/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/offline/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/playlist/[id]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/queue/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/search/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/settings/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/stats/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/sync/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/track/[id]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769
@@ -67,9 +287,9 @@
     "/developers/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769
@@ -78,9 +298,9 @@
     "/login/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769
@@ -89,9 +309,9 @@
     "/oauth/authorize/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
-        "static/chunks/3sy1wlnzdolob.js",
-        "static/chunks/43twmnu3j48jl.js",
-        "static/chunks/04kbs-4gbt44i.js"
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
       ],
       "runtimeModuleIds": [
         48769

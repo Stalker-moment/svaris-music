@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/app/layout,_N_T_/app/jam/layout,_N_T_/app/jam/page,_N_T_/app/jam"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/app/jam/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bcb0020ea87632bbb856071c690cc59f8811891968641a5120ef88530917473a/$/app/jam",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/app/jam/page"
+    },
+    "isFallback": false
+  }
+}
