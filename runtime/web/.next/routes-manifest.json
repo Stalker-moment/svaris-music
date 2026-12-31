@@ -85,6 +85,14 @@
         "nxtPid": "nxtPid"
       },
       "namedRegex": "^/app/track/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/user/[handle]",
+      "regex": "^/app/user/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPhandle": "nxtPhandle"
+      },
+      "namedRegex": "^/app/user/(?<nxtPhandle>[^/]+?)(?:/)?$"
     }
   ],
   "staticRoutes": [
@@ -153,6 +161,12 @@
       "regex": "^/app/offline(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/app/offline(?:/)?$"
+    },
+    {
+      "page": "/app/profile",
+      "regex": "^/app/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/profile(?:/)?$"
     },
     {
       "page": "/app/queue",

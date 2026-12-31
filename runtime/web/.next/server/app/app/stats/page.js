@@ -11,7 +11,7 @@ R.c("server/chunks/ssr/07co_next_dist_client_components_07_9fyo703xjp._.js")
 R.c("server/chunks/ssr/07co_next_dist_client_components_builtin_forbidden_0b422w2381hor.js")
 R.c("server/chunks/ssr/07co_next_dist_client_components_builtin_unauthorized_17eew4gzxn8ug.js")
 R.c("server/chunks/ssr/07co_next_dist_08f2kulh3_jjo._.js")
-R.c("server/chunks/ssr/_0yhnt_jlkk0cn._.js")
+R.c("server/chunks/ssr/_0ndw87v-4d550._.js")
 R.c("server/chunks/ssr/apps_web__next-internal_server_app_app_stats_page_actions_mjs_10c5isetbhohs._.js")
 R.m(21281)
 module.exports=R.m(21281).exports
