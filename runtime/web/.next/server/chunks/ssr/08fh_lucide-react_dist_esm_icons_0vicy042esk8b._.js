@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[79273,a=>{let b=(0,a.i(86807).f)("arrow-left",[["path",{d:"m12 19-7-7 7-7",key:"1l729n"}],["path",{d:"M19 12H5",key:"x3x0zl"}]]);a.s(["f",0,b],79273)},86099,61769,a=>{var b=a.i(86807);let c=(0,b.f)("circle-check",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["path",{d:"m9 12 2 2 4-4",key:"dzmm74"}]]);a.s(["f",0,c],86099);let d=(0,b.f)("server",[["rect",{width:"20",height:"8",x:"2",y:"2",rx:"2",ry:"2",key:"ngkwjq"}],["rect",{width:"20",height:"8",x:"2",y:"14",rx:"2",ry:"2",key:"iecqi9"}],["line",{x1:"6",x2:"6.01",y1:"6",y2:"6",key:"16zg32"}],["line",{x1:"6",x2:"6.01",y1:"18",y2:"18",key:"nzw8ys"}]]);a.s(["f",0,d],61769)}];})()
+
+//# sourceMappingURL=08fh_lucide-react_dist_esm_icons_0vicy042esk8b._.js.map

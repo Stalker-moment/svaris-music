@@ -41,4 +41,4 @@ Every chunk inside `runtime/` is hashed in `runtime/manifest.sha256`.
 
 ---
 
-*Copyright © 2026 Svaris. All Rights Reserved — Proprietary License.*
+*Copyright © 2027 Svaris. All Rights Reserved — Proprietary License.*
