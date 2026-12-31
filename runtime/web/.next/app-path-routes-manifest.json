@@ -36,5 +36,7 @@
   "/login/page": "/login",
   "/manifest.webmanifest/route": "/manifest.webmanifest",
   "/oauth/authorize/page": "/oauth/authorize",
-  "/page": "/"
+  "/overlay/[handle]/page": "/overlay/[handle]",
+  "/page": "/",
+  "/status/page": "/status"
 }

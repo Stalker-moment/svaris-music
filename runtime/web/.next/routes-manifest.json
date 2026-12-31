@@ -93,6 +93,14 @@
         "nxtPhandle": "nxtPhandle"
       },
       "namedRegex": "^/app/user/(?<nxtPhandle>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/overlay/[handle]",
+      "regex": "^/overlay/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPhandle": "nxtPhandle"
+      },
+      "namedRegex": "^/overlay/(?<nxtPhandle>[^/]+?)(?:/)?$"
     }
   ],
   "staticRoutes": [
@@ -269,6 +277,12 @@
       "regex": "^/oauth/authorize(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/oauth/authorize(?:/)?$"
+    },
+    {
+      "page": "/status",
+      "regex": "^/status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/status(?:/)?$"
     }
   ],
   "dataRoutes": [],
