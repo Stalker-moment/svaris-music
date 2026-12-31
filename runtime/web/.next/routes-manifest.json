@@ -127,6 +127,18 @@
       "namedRegex": "^/app/blend(?:/)?$"
     },
     {
+      "page": "/app/charts",
+      "regex": "^/app/charts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/charts(?:/)?$"
+    },
+    {
+      "page": "/app/explore",
+      "regex": "^/app/explore(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/explore(?:/)?$"
+    },
+    {
       "page": "/app/history",
       "regex": "^/app/history(?:/)?$",
       "routeKeys": {},
@@ -155,6 +167,18 @@
       "regex": "^/app/lyrics(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/app/lyrics(?:/)?$"
+    },
+    {
+      "page": "/app/messages",
+      "regex": "^/app/messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/messages(?:/)?$"
+    },
+    {
+      "page": "/app/now-playing",
+      "regex": "^/app/now\\-playing(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/now\\-playing(?:/)?$"
     },
     {
       "page": "/app/offline",
@@ -197,6 +221,12 @@
       "regex": "^/app/sync(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/app/sync(?:/)?$"
+    },
+    {
+      "page": "/app/whats-new",
+      "regex": "^/app/whats\\-new(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/app/whats\\-new(?:/)?$"
     },
     {
       "page": "/apple-icon.png",

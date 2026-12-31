@@ -5,7 +5,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 63810,
+      "htmlSize": 64322,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -62,7 +62,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 11611,
+      "htmlSize": 12123,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -90,7 +90,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 11706,
+      "htmlSize": 12218,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -118,7 +118,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12231,
+      "htmlSize": 12743,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -142,11 +142,67 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/app/charts": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 12855,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/app/charts",
+      "dataRoute": "/app/charts.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/app/explore": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 12857,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/app/explore",
+      "dataRoute": "/app/explore.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/app/history": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12245,
+      "htmlSize": 12757,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -174,7 +230,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12246,
+      "htmlSize": 12758,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -202,7 +258,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12235,
+      "htmlSize": 12747,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -230,7 +286,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12229,
+      "htmlSize": 12741,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -258,7 +314,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12221,
+      "htmlSize": 12733,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -282,11 +338,67 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/app/messages": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 12859,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/app/messages",
+      "dataRoute": "/app/messages.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/app/now-playing": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 12865,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/app/now-playing",
+      "dataRoute": "/app/now-playing.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/app/offline": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12245,
+      "htmlSize": 12757,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -314,7 +426,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12345,
+      "htmlSize": 12857,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -342,7 +454,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12227,
+      "htmlSize": 12739,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -370,7 +482,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12221,
+      "htmlSize": 12733,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -398,7 +510,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12229,
+      "htmlSize": 12741,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -426,7 +538,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12245,
+      "htmlSize": 12757,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -454,7 +566,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 12233,
+      "htmlSize": 12745,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -469,6 +581,34 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/app/sync",
       "dataRoute": "/app/sync.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/app/whats-new": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 12861,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/app/whats-new",
+      "dataRoute": "/app/whats-new.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -514,7 +654,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 16483,
+      "htmlSize": 16995,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -542,7 +682,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 14143,
+      "htmlSize": 14655,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -602,7 +742,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 11200,
+      "htmlSize": 11712,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -662,7 +802,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 11705,
+      "htmlSize": 12217,
       "experimentalBypassFor": [
         {
           "type": "header",

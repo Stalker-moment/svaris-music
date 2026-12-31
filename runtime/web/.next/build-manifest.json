@@ -7,9 +7,9 @@
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/Yor1j4lc1F35_4g9I5t5s/_buildManifest.js",
-    "static/Yor1j4lc1F35_4g9I5t5s/_ssgManifest.js",
-    "static/Yor1j4lc1F35_4g9I5t5s/_clientMiddlewareManifest.js"
+    "static/GYcXCdlfnEIz7Oc9fa7fM/_buildManifest.js",
+    "static/GYcXCdlfnEIz7Oc9fa7fM/_ssgManifest.js",
+    "static/GYcXCdlfnEIz7Oc9fa7fM/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/1cf2r6fq-1jk-.js",
@@ -108,6 +108,17 @@
         48769
       ]
     },
+    "/app/charts/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
     "/app/collab/[code]/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
@@ -120,6 +131,17 @@
       ]
     },
     "/app/collection/[id]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/explore/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
         "static/chunks/1e61q65_q5ez7.js",
@@ -186,6 +208,28 @@
       ]
     },
     "/app/lyrics/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/messages/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/now-playing/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
         "static/chunks/1e61q65_q5ez7.js",
@@ -296,6 +340,17 @@
       ]
     },
     "/app/user/[handle]/page": {
+      "otherChunks": [
+        "static/chunks/1cf2r6fq-1jk-.js",
+        "static/chunks/1e61q65_q5ez7.js",
+        "static/chunks/2t1cdfjwfqh_6.js",
+        "static/chunks/1vxhwtlh83qbk.js"
+      ],
+      "runtimeModuleIds": [
+        48769
+      ]
+    },
+    "/app/whats-new/page": {
       "otherChunks": [
         "static/chunks/1cf2r6fq-1jk-.js",
         "static/chunks/1e61q65_q5ez7.js",

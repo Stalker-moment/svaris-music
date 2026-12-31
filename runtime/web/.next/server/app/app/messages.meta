@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/app/layout,_N_T_/app/messages/layout,_N_T_/app/messages/page,_N_T_/app/messages"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/app/messages/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/e8a8080c88f601eb536f44fddd896e89bc14ecef6ab6a575c8d7ade05af1dac8/$/app/messages",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/app/messages/page"
+    },
+    "isFallback": false
+  }
+}
