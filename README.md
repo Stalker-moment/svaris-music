@@ -7,7 +7,7 @@
 ---
 
 ## Key Capabilities
-- **Hybrid Desktop & Mobile UI:** Switch freely between **Spotify Desktop** (draggable resizable 3-panel layout, manual drag-reorder queue & playlists), **Lyra Resonance** (dynamic album artwork glow), and **YouTube Music OLED** shells.
+- **Hybrid Desktop & Mobile UI:** Switch freely between **Spotify Desktop** (draggable resizable 3-panel layout, manual drag-reorder queue & playlists), **Svaris Studio** (dynamic album artwork glow), and **YouTube Music OLED** shells.
 - **6-Source Word-by-Word Lyrics:** Better-Lyrics-grade 60fps syllable sync with Romanization (Japanese/Korean), millisecond sync offset persistence, and community submissions.
 - **Audiophile DSP Engine:** Built-in 6-band Parametric Equalizer with studio presets, loudness normalization, smooth crossfade, and **Offline Audio Cache**.
 - **Real-Time Social & Multi-Device:**
