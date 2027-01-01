@@ -10,10 +10,10 @@
 054a6c86e69aee024e03fda53ac811b341a58d5c77a3f95594a9a543b89ae518  runtime/web/.next/server/chunks/_0ku2hwap9qqib._.js
 05a48e238f92ad310e7d8560d717817ff70a7be344ce8d9ecb982caa59dd625b  runtime/web/.next/server/app/_not-found.meta
 05d383eb47be33070abeb36aa96904358dfdda6a4259a932a2fba3b49fd92f8b  runtime/web/.next/server/app/app/artist/[id]/page.js.nft.json
-060b37b52213ad974081a67892593282f2f9ed9a282636fbe69d63df9992f346  runtime/api/apps/api/src/routes/auth.js
 063ac176b160fde7f6d53b41615a38d3e0746ad2066cac2acdffb289c17d825c  runtime/web/.next/server/app/manifest.webmanifest.meta
 073da5184c9312a272d1470aaec8a55bfa1c7f262c2555890010d61f1eafa9bc  runtime/web/.next/server/app/app/settings.html
 091a04fa67c7907b98e106fcff8b964e13129754fce72d24f3025b97c4887fa3  runtime/web/.next/package.json
+093c9421717e574e18927886be1c5d8a49f9bcfb72187b9fe80d78f12d62f1b9  runtime/api/chunks/sv-d65qmjwy.js
 09418560ae30a3913ea3ba71af23bf947cb505f8aaa8cc461b93f9ac1982d9d0  runtime/web/.next/server/chunks/_0m2fhd7jpim7v._.js
 0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683  runtime/web/.next/static/chunks/0cz1d0mv5g_q7.js
 09e65e5896b45f34ef9ec049ef45039a18c22897ba862ac67d7ad06b7f3a5563  runtime/web/.next/server/app/admin.meta
@@ -46,7 +46,6 @@
 1754a9d0c483d05f1779d37428fadd0f652b8304844826bc78a5a947280a1309  runtime/web/.next/server/chunks/044u_web__next-internal_server_app_apple-icon_png_route_actions_mjs_04brqvdgr3t8i._.js
 18261c50e35a7ed4aaec417f39036d740ac1d0b3d419f56b60425ac92118c402  runtime/web/.next/server/app/icon.png/route.js.nft.json
 182d6a1d057d765be1149176363bb89cf032572b3375d0a0baaadc27b16da577  runtime/web/.next/server/app/app/artist/[id]/page.js
-1834f941bf1eaeb5ece89454c05da40103c8e02da00f466db7166d1583f4a664  runtime/api/chunks/sv-2c63yvcv.js
 186a650295a1c29a41cdc9f0c134f89dc1f18d1425d361a317dcfe8d3b52bdea  runtime/web/.next/server/app/app/collection/[id]/opengraph-image/route/app-paths-manifest.json
 192f39a4dee148d8bfc3dc2282cbfd73d242409118ca71bce9e477f57744785f  runtime/web/.next/server/app/login.segments/_tree.segment.rsc
 194da7efda2fa9275d933742d005202be04d36b866e6fd25e510b24bd232d077  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_12iir-favxbza.js
@@ -75,10 +74,10 @@
 226dd7648ecf2560c0bc38a235bd5507c0104ac1d9cf5ed132bf6fa8cb244e8c  runtime/web/.next/server/app/_global-error.meta
 22d72b3ef66bc18631fde38ad7658dd603031c845d47d01390de3151a8a92082  runtime/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_app_liked_page_actions_mjs_1s6giboishz6g._.js
 2315e4aecb7b3fa1c4fc332e3d65b2d700f14f487ba956199d9830a9d8f426fd  runtime/web/.next/server/app/_not-found/page_client-reference-manifest.js
+2434f5148efc12d4af96571839a28cf212236e1617e1eb94cb94b68895d4d64b  runtime/api/chunks/sv-70421rat.js
 2445b38565f96aa6d3c91c83288013db90b4b939a646f52ba003b8f9eeb345db  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_07u0v0afp2ar1.js
 245851498201f5adbde1ec7e096e0fca78a41fa0f6ec5545e699b3cde056062c  runtime/web/.next/server/app/developers/page/next-font-manifest.json
 257a20c722f2862039dc1bb1709995006ba6d12723445c03baa035edeb39c889  runtime/web/.next/server/app/app/user/[handle]/page/next-font-manifest.json
-25b9e9eecb3be9a975365958088dee73fb638a04029524033ea907c58aa45c93  runtime/api/chunks/sv-34tyr0tf.js
 25fcc9f70e365082b99afe140d2900a06aa9d03612c76ca21b1147cd5f44880f  runtime/web/.next/server/app/apple-icon.png/route.js.nft.json
 261ad58cc887856aacbd7981b957973ecb378b36a4fb5dbbfa2f2fa18ca16880  runtime/web/.next/server/app/app/settings/page_client-reference-manifest.js
 262f87d8f6722811da89642371602b913d257c74996c76b6daea8548f48efd9b  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1hg1ni6myskrq._.js
@@ -88,11 +87,13 @@
 2700861bfda8d6d6c56cbf65fa80e0bc993897b0dbc671dcff62879f768eae01  runtime/web/.next/server/app/page.js
 2797e09060a280ede0627232e2a1d0b8367066d09a2fadf7ade1cc44ec5531af  runtime/web/package.json
 284b0da1520a28f64c722da4a1af46ad807f6454cede79ac74073ba9c31ba4a9  runtime/web/.next/server/app/app/album/[id]/page_client-reference-manifest.js
+284b9ff9af1794023b3e1c2c40076a4910fcdcc0743f35e3643625c0316df39b  runtime/api/chunks/sv-kmfqhpb3.js
 286726c10603cc75c15d183739ac01f1bf842fd087dd1a58aa62f1c6f7475564  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1v908pfo5l-3w._.js
 2897731b52230d7a54156c752265b78e0154da22ddaf45a73cde3d8441141f01  runtime/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_admin_page_actions_mjs_1sd6hmq38q-s7._.js
 290f44106b03aa605591a66f8f9b04b1652f421ddc0d495a040e479e816d4a82  runtime/web/.next/server/app/status/page/next-font-manifest.json
 295abaf486bb54ac1378a7605c4b489941e358375425c553ed166e8387c6aadf  runtime/web/.next/server/app/admin/page/app-paths-manifest.json
 297c55656f197d6e2bf658b74ee19ff6297a814f854d742f7c0a96d84b77dc38  runtime/web/.next/server/app/app/now-playing/page_client-reference-manifest.js
+298dc0552dbde5bf4ff5761dea720b477825f1d09cb339a93de3ef4e1133fbb9  runtime/api/chunks/sv-zemc029g.js
 2a001d894716345cc822dee7b1c8a99082f7ec7aa1e96aa5b7cc9b8cd1e0e668  runtime/web/.next/server/app/app/messages.html
 2a0fdd725dbd880b680fde46561eceb4b950b2cefd1f39e41e2ff6716352d56f  runtime/web/.next/server/app/app/lyrics/page/next-font-manifest.json
 2a42a53f64e465d15cbe9a6777fcc92b2b621d0cebad4de97b9ff09ca1b2bb4d  runtime/web/.next/server/app/app/history.rsc
@@ -109,7 +110,6 @@
 2d1d6fd80e6b02563b161d0fe538a982e7ef2742e8847c2d198122ec54d3ffb5  runtime/web/.next/server/app/app/explore.rsc
 2d75fae1c8c67a8176b28094ff4d6a1695788338c9578f4e47ab59464bcc57e5  runtime/web/.next/server/app/app/collab/[code]/page.js
 2e1858fc6f09b49d4c1f848b06f7de20d6ee3702db3519f5e12bbb94ed674467  runtime/web/.next/server/app/app/page.js
-2e52d895f2ec7e41dc92b13c1adb2c6885ca4adce91111fec30dce196c09343d  runtime/api/apps/api/src/routes/developer.js
 2fa1465c4c290daeda22b453c3c319d099509b5b4290163fc0adf329e606dd96  runtime/web/.next/server/app/app/explore/page.js.nft.json
 2fe33f2501c956596d8c95b9bf99e021d545d341197f9d561135fc28f2311b68  runtime/web/.next/server/app/app/search/page/build-manifest.json
 3008b6823eb3846ff194047fad14fa4c93520d95fa37acc452854b70fedfbeef  runtime/web/.next/server/app/_not-found/page/build-manifest.json
@@ -155,7 +155,6 @@
 3fa33b3f68bff650007d30e2ea9a1fdb1436aded859eda334e16b8c445145999  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__0uo-8crjsg68w._.js
 4071e4289c1a2eb72ad7b4574ef4c2427ecef3d77fd31e179b8b436889338422  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_03_ciyrkd4624.js
 40e79670b742e9a35ffcee8773785e24910b4ad9e55a41374b567cf96cd915d1  runtime/web/.next/static/chunks/2t1cdfjwfqh_6.js
-4171420f00336dbf7147f45a5b6d95ef6d40c1f6ec183aea75dbbd3d7c84534e  runtime/api/apps/api/src/routes/downloads.js
 4190b50b6f1f0746bb5c46b99651dfda4a4ccfe5561ec78697b604c48d39a824  runtime/web/.next/server/app/app/liked/page/build-manifest.json
 41b4ad1889a1ad0a6813aae9d3e49f76394baa43877c9d907bc9638edb52d81e  runtime/web/.next/server/app/app/library.meta
 41edbe813ba43a56fd7baa6fcb76020914c60085d6a69cdfb9e7077219ecc5ca  runtime/web/public/assets/svaris-icon.jpg
@@ -165,6 +164,8 @@
 42b9a308bbbd0da5fa58a91a5727a2527bdcd93c3ed18fd0e47504ed86a1b3cb  runtime/web/.next/server/app/app/whats-new.rsc
 43472ac11e3302ac40925133cb96f933dd457c87486a7d2acf955e765b840720  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__03n_4jh856-vl._.js
 43b37f4d86f073ceeef533d23d9fa3798135f3251319286ffd56058684c6fda1  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1-opfsd2j2lje._.js
+4402c15765b50dee1e2c4e552e254c0aa8dd88b9a0f0e428246c8b98d4322fb4  runtime/api/apps/api/src/routes/music.js
+4410ed7c0bbc7648742e331bd4c316f815f30ecbf7d5b60ad60323906b9f028c  runtime/api/apps/api/src/routes/sync.js
 44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  runtime/web/.next/server/app/_global-error/page/react-loadable-manifest.json
 44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  runtime/web/.next/server/app/_not-found/page/react-loadable-manifest.json
 44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  runtime/web/.next/server/app/admin/page/react-loadable-manifest.json
@@ -208,7 +209,6 @@
 4467020fe6ddd2aaf8014fca7553728726528f3925fc50f556d8c4eb8b653a03  runtime/web/.next/server/app/app/collab/[code]/page.js.nft.json
 449290bf2682844cfc1834f875a632930cfb209da73eb1e1190eb6d117f21dd7  runtime/web/.next/server/app/app/artist/[id]/opengraph-image/route_client-reference-manifest.js
 44eb0a1f9109fc22d7b49a60bd1a34cf0555ad92d1385612848e4ddd90dd55fb  runtime/web/.next/server/app/app/search.rsc
-45022c37cb1df0b01dfba38d64a4fe7ccbcabcc61b97a23a6a08fdb48962e72d  runtime/api/apps/api/src/routes/sync.js
 454437cc2852fd5d1092476f16edf51ae5f81ca302d843de74d06d68dee287b4  runtime/web/.next/server/app/app/stats/page.js
 45970686e637fe8aef76a7293d6fff9fc3278163dcbf7f764b38c593d64a4b45  runtime/web/.next/server/app/app/jam/page_client-reference-manifest.js
 46b6338e094a42002793c457e9d6120930e2fe8c6a5403028e2341e99fadb31c  runtime/web/.next/server/app/app/page/next-font-manifest.json
@@ -265,6 +265,7 @@
 57d7414295349cbe565bc97a40bb54a13213226fe7db594b3e0fa4893747da28  runtime/web/.next/static/media/apple-icon.301kvpustgn7h.png
 57dc9013a9037520152f8214e61b64c08d269916f19ef273028379857e085f3a  runtime/web/.next/server/chunks/[externals]__0wc79dh2y394d._.js
 57fce7bff16b4333035a1e15c6d8b2880591feea68d561835352eb0e6ec17196  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__159fpjgp_-ttv._.js
+587d08ecfbca8183dc2cf4bd86c7655d7abb00f9707ccc006a708bea592529c0  runtime/api/apps/api/src/index.js
 5949c870c16215a3dd4bd4ce696499e9c5b60a30840563f48fec0a5f9eb51dad  runtime/web/.next/server/app/app/queue.rsc
 59f5cedd7de393f46bbef59fa6a63a24f4ffff72d9e1867d3b30fd4e0b7cafe5  runtime/web/.next/server/chunks/ssr/07co_next_dist_client_components_builtin_unauthorized_17eew4gzxn8ug.js
 5a153ff994f6cdfcf9d295fba6fde57ce31ae4525fcf51a002c6cf2a8f3d26aa  runtime/web/.next/server/chunks/_0uyx1qvkfn9nz._.js
@@ -299,13 +300,13 @@
 62f90fa68c4163a5f5517c8d199b4ac798588024372d5ee6997044b6d926d019  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__0da8mveazy3gp._.js
 6307a125c4e480de039855930ecde4070a7f2601d6d42ef60e4ee49ab9f803d1  runtime/web/.next/server/app/app/sync.meta
 6317e296f1fa898c888e678b6db0a77eeb80d88b3812972bfc273e6677b82084  runtime/web/.next/server/app/oauth/authorize/page/build-manifest.json
-64270edddad2f033579cd0b81ff65f48c50fe9ce12a70f0b6eb4417c18e10dd5  runtime/api/chunks/sv-svbtn9ts.js
 642e57e9664ebebf9024fcd5802fc1eb04459319b44e39f26c5a632d54484600  runtime/web/.next/server/app/app/messages.meta
 64629e9457aab5a5437f34f35f98dce22bd8d8cee7326301ee103450ebc2f59b  runtime/web/.next/server/app/app/blend.segments/app/blend/__PAGE__.segment.rsc
 647fb65e6b7cffa953ccb6cca51bc65fa50e76b2da60c1d616ab6dd52480839d  runtime/web/.next/server/app/app/playlist/[id]/page/next-font-manifest.json
 652d7d92de5935fc0f8f414f2a5813429f7b178d8d06470db758e0948e444a51  runtime/web/.next/server/app/admin.rsc
 65492aede0b302c9d93401567bbf792a6caf8d589778a910572b6cd174b35ea9  runtime/web/.next/static/chunks/1e61q65_q5ez7.js
 65ed8d6d4aef40954b2c0f64952058562eed2fcebafa9f2968e3618dfb5f9ba8  runtime/web/.next/server/app/app/jam/page/build-manifest.json
+6604d13c6689b90935c6282001327434c00cefa1f57fa80b2a847c45726d8093  runtime/api/apps/api/src/routes/auth.js
 66e1ab3b433ee7824dd098091790de7c5f2f8b9d8c72c59cad831240613756ef  runtime/web/.next/BUILD_ID
 676dd1cc6cde8ff8e405a5ddd2bf687e94256bd0d64e445c6ddd806364b4a181  runtime/web/.next/server/app/app/queue/page/build-manifest.json
 678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00  runtime/web/.next/static/pngG4RmGw6-Y7IsT0Zo9f/_ssgManifest.js
@@ -321,7 +322,6 @@
 6b97bbf77fb9bbf438f73c9b69431d35847fdd9d1b2e94d6d09cd2d541f7b1c5  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__20mhgjm3zq5_i._.js
 6bcd92322a8cf3d56deed58176a846ecfd8bd2d806961aab04e3972a2a90af31  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1zm6_nf0jhrnn._.js
 6da4888a3ba2d1ce84bce57bc09e28ad4a623c0eac1d914d19cb71343467e086  runtime/web/.next/server/chunks/ssr/_0ol-fvzkg31nj._.js
-6e0372e26d61135f575527b31b0357da3bc673add14208579d37ff57f40bc50d  runtime/api/chunks/sv-v8yf72a8.js
 6e2ba84e9459602abdf1879e1efdb7380230edc2087c1c1e03f3fd7920ef9b52  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__09j9sdpla6wu_._.js
 6e61c07f26c014a86fb734bd2ea841c0b405367bdfa1a44f698d82ae201790eb  runtime/web/.next/server/app/app/jam/[code]/page_client-reference-manifest.js
 6ee678c33f388dd7ba59700ebea635deb98821baafd817b09891f7927177f702  runtime/web/.next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2
@@ -340,6 +340,7 @@
 7429316479ccf4f10a967dc357bd8d38257bd20cde9513d5968d860fa39d9ff7  runtime/web/.next/server/chunks/ssr/08fh_lucide-react_dist_esm_icons_1d0bkx5of7271._.js
 743ab269da74a7a4065abe3902f48588caa353597f3b16714f453d21784bf7d6  runtime/web/.next/server/app/app/settings.segments/app/settings/__PAGE__.segment.rsc
 7469f038c596afc09bd5b696deb7d0634519d451c093c553e3a50c482d43e0a0  runtime/web/.next/server/app/app/offline/page.js.nft.json
+746d505d39de0c64d64db0401e7f845e9be19e3004859b70947633b1eaad95f7  runtime/api/apps/api/src/routes/downloads.js
 748863abf92f5b0d6f1ac0452cdad73f754da48107b5b59ff6dbb3a979d37e03  runtime/web/.next/server/chunks/ssr/[externals]_next_dist_compiled_@vercel_og_index_node_1qv9g7i6_vcn8.js
 748db9997e74eee2cc5b066e1dcd6cb3f76ed61d652bfe9fbf6f4381f2103d08  runtime/web/.next/server/app/app/sync.rsc
 7498f43d3751adefce8bb75f8f4dcb43c5f23462ee44919bed5b95de90906242  runtime/web/public/assets/jam-session.jpg
@@ -356,7 +357,6 @@
 796eaecdf7ac24143149eb9da493c275fc336be21f8de21b7309a78612a99105  runtime/web/.next/server/app/app/playlist/[id]/page.js
 7981288c575596266525675945c4cbfd1916a20f4ac8d0812068710b14f31038  runtime/web/.next/server/app/app/messages.rsc
 79e026e9ae3b7a95eee0cb65ef982f4cd958631f282ad43e96d9285b2094d190  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_1kdjrze_2z3z5.js
-7b1e61bdeff6d1531d9203bb5ccaf646906308d7013cd1d9ccfe4ddae1b0e604  runtime/api/apps/api/src/routes/library.js
 7b3316411d644dab36b97f434721fcdc667b1a056dbce39f10bcf87cde1a282e  runtime/web/.next/server/app/app/playlist/[id]/opengraph-image/route.js.nft.json
 7bbac9e29bd5eff388cc52b891382453c1434b13e470c4384b10e3b360b8485b  runtime/web/.next/server/app/app/collection/[id]/page.js
 7beaa59663158c6ec442a1cf7b5ea97e0bf2d5d581c780a5f412a669b61112c6  runtime/web/.next/server/app/_global-error/page/build-manifest.json
@@ -390,6 +390,7 @@
 83995f6a0e3a540edefa2df43c905808a171a7ed2b39fe7cd41a56b384b1cdb1  runtime/web/.next/server/app/admin.html
 84252449c8b7f0b1b06632fb483b175db2248b8f129d40eafffe4b5a730f52fe  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_1t0lwf5fpwd6g.js
 842f37751c59c94e2fd385da8d8493d1b78fa2325aced8acf7fb11c6d0baa449  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_0f6m93t0gb5wd.js
+848abe233431c4a7e45e1cec12d64946aef832467c368c28005ccda8ccfab38b  runtime/api/apps/api/src/routes/social.js
 84b9b06e359f89bae4c554f1bc42978d34bacf7b1531131168139595dfbcb976  runtime/web/.next/server/chunks/ssr/07co_next_dist_client_components_builtin_global-error_0uj7sdomopruq.js
 856d4f7cbaf22fd405cc0bc6ee7baae845670d292b5553a25420f3d9f4803f18  runtime/web/.next/server/app/admin/page.js.nft.json
 85bded4100fd690eef3976e8c0119bca8642e99aef235ee1fccfb1a955e8c5b0  runtime/web/.next/server/chunks/1no0_server_app_app_playlist_[id]_opengraph-image_route_actions_mjs_0b8s3o0_jid_u._.js
@@ -398,6 +399,7 @@
 86e1c6b4cd5ecb7b3e65ef49ccaf87d04b0c217b2bf6a2e480875b5e39126f71  runtime/web/.next/server/app/app/liked/page/app-paths-manifest.json
 871d78fbda9a3891619f920600622b54656d05551dd070f590cb4518392343cb  runtime/web/.next/server/chunks/ssr/apps_web_src_app_developers_page_tsx_1scr9-itek0oi._.js
 87513b97410b2a191d988a13f3f9bf359973a23a0b84dcaf1c5884d072ad33db  runtime/web/.next/server/app/status.html
+8780c9edb99c3c5f77b51756f199d043cce9d6c2929b10fa255b8d23492b7936  runtime/api/apps/api/src/routes/lyrics.js
 87a5c78f9d9ab5f6744847d0b7c10ef38f49b54b47e1df7332d8c78faeccb205  runtime/web/.next/server/app/_not-found/page.js
 87c40f510e561475e630fc4552bf1543a9f7088c3b8e80af8ed46db0254b25ef  runtime/web/.next/server/chunks/[externals]_next_dist_compiled_@vercel_og_index_node_1qv9g7i6_vcn8.js
 87e0e7e98be8f89ddb6b35d50facab6fc737ce8d2e91b58b1276579d6bd9bf02  runtime/web/.next/server/app/app/blend/page/app-paths-manifest.json
@@ -408,7 +410,6 @@
 89690a90758034acb4dddad4f6412fa3de3ce0bfd4eda87064718fd622b2aad8  runtime/web/.next/server/app/app/charts.segments/app/charts/__PAGE__.segment.rsc
 897f77ce744a35796468624aa9f852e533448cda5f7c6f961ad0f78cd0709a98  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__05tqnki4gxsg8._.js
 89c68cee45617b9ce3b407e39dfb2014ae74fc5d2f01003f6d6d11a358bee72c  runtime/web/.next/server/app/app/settings/page/app-paths-manifest.json
-89d3cca8918db3ccfa277dcef04058a6d5f720d4b325f1c26a53d7b3002a4c27  runtime/api/chunks/sv-967jgrfd.js
 8a213685f3697d0ff004af4b11745061330d7c96f9d0b41ab868b9bb225caa65  runtime/web/.next/server/app/oauth/authorize/page.js
 8a8f34bb790cc18ee97083e0cb9a38309e3116025635ed137875dd07add0518a  runtime/web/.next/server/app/login.rsc
 8acefaa48d33ba1fd17b9615dd24fbf53e16f1ef6ad1fd78f189094125543751  runtime/web/.next/server/app/app/history.segments/app/history/__PAGE__.segment.rsc
@@ -443,6 +444,7 @@
 9459487304a5a37de085cb69e80817ba16b642a3adf27a15e2a3b6702cd492ff  runtime/web/.next/server/app/app/jam/page/next-font-manifest.json
 946ce2799e34930aed2496edffa72812b3b9ae008612feb963867e7b0ac76ac0  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1ylzt1ypxgblw._.js
 9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea  runtime/web/.next/static/pngG4RmGw6-Y7IsT0Zo9f/_buildManifest.js
+956422e8874c4e8f4e11945b38043ce806783974b1ffbf445398552c62294f0f  runtime/api/chunks/sv-q1pgyhrs.js
 95de803060020f1400add64083e4d973db85c66ca0ad60d675fbe56c04c26099  runtime/web/.next/static/chunks/25fzsxwqzqxrp.js
 96140aeeaf64c49504179f0107099adf46a267c250f0020e86649cfd50c7c0f9  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_1sb0vpj1f_gvk.js
 969ca4097b9ab304bf304eede7bc88fb353fac918c20d0d6cf9d9fcfb7a0e7d5  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_0nvtbi_384pod.js
@@ -473,20 +475,23 @@
 9e6de2830a9a4cdbe82433a4dc8078cabc98bc77eddbdb46c195bd7bf370d0e7  runtime/web/.next/server/app/app/artist/[id]/page/build-manifest.json
 9ec3aae1e58a51d9b86a29ceccbbe376fdc90578b2f0b58e609bb8f48297bda1  runtime/web/.next/server/app/_not-found/page.js.nft.json
 9ed3e95a6c9d48faf192c55ac548327f3db5be9d8d0867f8167b67520e8defb8  runtime/web/.next/server/app/app/queue/page.js
+9ef37281d95191a80f8244f01b095731e03b4d172dc22b204fb71e3729c523ef  runtime/api/chunks/sv-jzjdm6k5.js
 9f659c0108eed95cad38afea30520262db1f6a035cdd35e2422330cdda0c18bd  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__0ehah7hiiejdv._.js
+9ff18420b8477c076bd5e5a2a624363cbd709ffa47b01106c881512972a0d47b  runtime/api/chunks/sv-zrbw951h.js
 9ff3a14ab1abe2d638b3934a0942bf7da6cf8045c7451629e3d45620e32f67fb  runtime/web/.next/server/chunks/ssr/08fh_lucide-react_dist_esm_icons_1q0lt47p1hotd._.js
 a04fc7ed18a8037149ce0bfda58076709d8e0840e136ed00abbdc196b7992443  runtime/web/.next/static/media/f7095de3000afb68-s.2ytmazkdrg7t9.woff2
 a07c3b4c5b69ac512649b68225e87c6b653e1402466853a24c3f6272656b0f9a  runtime/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_app_jam_[code]_page_actions_mjs_04nuhyq9uy5ws._.js
 a16f29d7d2a21a4f9b3249a82eb2725ed5bdb91500dfb5c4758977de27477f20  runtime/web/.next/static/media/12d4e8c1f08b4a66-s.0e__wj8580tc5.woff2
 a28766e6e0dfc537236f3d312f29bb0eb7207d16f6c5f4e6815df1654ba1b912  runtime/web/.next/server/app/app/user/[handle]/page/build-manifest.json
+a2ce7ad5662e1c3f5d3da35b344a9648593f7218785e85a8e7701d2d72998c25  runtime/api/chunks/sv-2c63yvcv.js
 a3866375341a3ead180aba160738880b5f9091c16fa1fbcba0bed71fb59338cf  runtime/web/.next/server/chunks/ssr/07co_next_dist_client_components_07_9fyo703xjp._.js
 a3ba4dca033cd29f1e8e8bcc8155a208bd6a2693d5b822503f9acfb973e67191  runtime/web/.next/server/app/download/page/next-font-manifest.json
-a4243a4062e9fe7fef6df2e2cb8c1c54555a92770d14467d01ad4c2ffb1d64b4  runtime/api/chunks/sv-529dh257.js
 a5295f6f9fd734e215546d04e160f747fc401e98b3f72c9336bee5735bfb9e20  runtime/web/.next/server/app/app/settings/page/next-font-manifest.json
 a58779ee0c841eddc806e0a5bd751925f8b78121f5fe59810d979939d58d2d1e  runtime/web/.next/server/app/developers.segments/_tree.segment.rsc
 a5d4071e4b20fcdcfb320ef60e0d0c281c11228a7beb9101bb719cc7a28ff41b  runtime/web/public/assets/hero-studio.jpg
 a65081fb411950458afb617bb4251dd15f86ec6b5589202f3acd5da1a7f50509  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_0bvr1-iq-79qa.js
 a66b1650b42bb84cdc215895e875396847f256b583d05d25a75911ea32f84cc5  runtime/web/.next/server/app/app/explore/page/app-paths-manifest.json
+a69539362ca196d92d16da5b8dc5d844656bb0a7cc85eb3ba2281dd0eccb0b2e  runtime/api/chunks/sv-tr228r1g.js
 a79798c743c77b1a5c9d927241747af25a289d2c86718e1eeadf59b7d04f736b  runtime/web/.next/static/chunks/2sl-ohrxkks8v.js
 a8c4bd7cd7073180e740d2d83a616b5cb0845579b73207eeafeae8532e70c901  runtime/web/.next/static/media/125b6750c58ce347-s.1icgra-w5i50b.woff2
 a91abf01fae9d91372d12c1f38fcf996e53dcf0ded0b02bdc3c5660da7ecb31b  runtime/web/.next/server/app/login.meta
@@ -509,6 +514,7 @@ aebd932e6a5a5dc71c44b2cff089c13d4b6f95aeaae8f702b031608f49edcdb0  runtime/web/.n
 af3b0af8b1ea11cf7de7384dea9374c6c65ab213915e69f472601b74305551aa  runtime/web/.next/server/app/app/whats-new/page.js.nft.json
 af7867226e2e09c4d19ec688bd3ac51535a54be2a667797f718b43018ae5aa26  runtime/web/.next/server/app/app/whats-new.segments/_tree.segment.rsc
 af94acc2256770c617a3f8e7a17492f36e17f976ae10eb28480bc296f3f9572f  runtime/web/.next/server/app/app/settings.segments/_tree.segment.rsc
+af978025963a3db915160a365fc64da17eb67bd9bc2a2feb7988a05c3e9690a0  runtime/api/chunks/sv-bdzv255t.js
 afc819ea326f03f456cbc962d3cded8c76b8c2d7e76bca32e9a140f17d7390e0  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_1mnyktpkxn5ci.js
 b0a47c6ab4106b0e2d624db5a9fc8749f7012ab94aa57a03ae805fe9c3d9358d  runtime/web/.next/server/chunks/ssr/_0gm0a4np5zior._.js
 b108673aba192bfe399950aaa4edc68ce035b24f465bd6faa326799bcf6aa5c1  runtime/web/.next/server/app/app/stats.rsc
@@ -519,7 +525,6 @@ b1af0941abca35e5ad874e6e0d2e9acb15a77e1a697229687b66c8e13ca60d9d  runtime/web/.n
 b21d64e82279c62e4ea68ec9d12524aa7b73e6b0363e62c03dbbf217955c29e7  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1d-7gf05pz-hf._.js
 b24bfd961c877db0ad4578a327233585bb6f618ed10a52913899a0418048d2f6  runtime/web/.next/static/chunks/1vxhwtlh83qbk.js
 b2866fd7b605df81b63b4f56e42a8ccd97534be65e5a708045aaded874f08794  runtime/web/.next/server/app/status/page.js
-b2951f41bec7d3d4310171b69d16adc306380b62ade6f8df3018d212661a4c25  runtime/api/chunks/sv-nyz1j8k8.js
 b2fd0dd5ee37fcfa03ceadbad9fa75a806bdaa1eb7917d928534b920f5609994  runtime/web/.next/server/app/app/artist/[id]/page/next-font-manifest.json
 b32c05d906c4859d52322fb7e43785bc34202f38507bb3d9a71d83dc157bf7c4  runtime/web/.next/server/app/app/profile/page.js.nft.json
 b37527cbcb331d436f990299e4bd7211b74a3fa33eace03aced857246c636ae9  runtime/web/.next/server/chunks/1no0_server_app_app_track_[id]_opengraph-image_route_actions_mjs_1e868y2zgif2c._.js
@@ -544,11 +549,8 @@ ba4b07570760835a02c1055eba13f3342e24193961376e4b030eed857f276c15  runtime/web/.n
 bafba3291c6eefc6a1c4336af06f2b637f62f32e37f5e0312cc410a9378f87c1  runtime/web/.next/server/app/app/lyrics.meta
 bc523d9a3f810a82002bc41fc91f29d52b44332f3f9069f98fd2c09b57c3de13  runtime/web/.next/static/chunks/34zqjgerhpxa0.js
 bd1ec26a5a718c30faa66baa6da500170a6c4de70c0f8c9b35803b45d5aae6ff  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__0xz9cem_1flwd._.js
-bd45f77135d244b03442276dedd2bbab2c0c6d10bd98fd9044576b73f86fee92  runtime/api/apps/api/src/routes/social.js
 bd4e002b843126a485432c1a9926f466d6e1642c4cdfdf36d60b13156308531e  runtime/web/.next/server/app/app/offline.segments/app/offline/__PAGE__.segment.rsc
 be3edaf5c33b386fb7b29504262f5b952e2fc936634d43cdeecdbd910b823180  runtime/web/.next/required-server-files.json
-c014462a4aa55a0ee26e209245d298a1fbfb617193682327447785a0b56a5438  runtime/api/apps/api/src/index.js
-c0380d9a7f0a1b9e29d097717e9c372c28b5efc8615f1ba068372820d2a86b7e  runtime/api/chunks/sv-rc3vv9j5.js
 c08e5f6c64fc4687a4d7d868eef7fc01ccf37ce3f5fbabd31b4fdce6c5e51fdb  runtime/web/.next/server/app/app/history/page/build-manifest.json
 c0c4075263b10024656c9de0b2c5981ec05ba2e50a6738beb3ccffefa0d60e73  runtime/web/.next/server/app/app/jam.html
 c0da7f30f57ca2a8af809994d5e1c4a5973dc9ae6c31d9e08be56c2a10cd17eb  runtime/web/.next/server/app/overlay/[handle]/page_client-reference-manifest.js
@@ -594,17 +596,17 @@ c9a282feab5c43b6946b07727b162ac96ccc115970361caff9ccda101d8bebd9  runtime/web/.n
 c9a7e4334bc7b215f9e81d92ea5197b1176e7ba0fd359a82528145a697af6d40  runtime/web/.next/server/chunks/ssr/apps_web_src_app_status_page_tsx_18j8op76un4wm._.js
 c9bfac7eda83ab0bbc4e8f244f5d42cb11d6f671d870ad5030adb16bd40f5898  runtime/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_app_whats-new_page_actions_mjs_0skjtt0mec-y2._.js
 cad35985f10c73992648c181d6c8bd6012eeccf89698a077b0b9520c2194b937  runtime/web/.next/server/app/app/user/[handle]/opengraph-image/route_client-reference-manifest.js
-caf11f8a8e7dea61b7e87386ed64e34fa9145d769524b3443980ca48c9aa5d36  runtime/api/apps/api/src/routes/music.js
 cb20271600f79c9b913f38a28683eb2cd21934a7da6f463f8d76b09dc68ef045  runtime/web/.next/server/app/app/search.meta
 cb4596ade8fbfeba2faabd3897e699ff84d5845a00a74e1f3285a3b06e778f07  runtime/web/.next/server/app/app/sync/page.js
 cb6647e5e18b43e3c87b1592b0476c1b058c029c0bec7213ce206edfc0c93e32  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__0g_4icaw2pit6._.js
 cb85f635642c2fbe451cb85a5ef2fc1b64e9b765f5e6769ff486617dfa190d87  runtime/web/.next/server/app/oauth/authorize/page/next-font-manifest.json
 cc0a9d30c8e6a13130a6fb8aa73af0b0d5021b3a9805745dafc01354dba5b5e8  runtime/web/.next/server/app/app/blend.rsc
+cc1d42a0b12ab0fd1dbd0c86fd9f8e3bda0e65027050def2ddaa53e75c26d468  runtime/api/apps/api/src/routes/developer.js
 cc75540438af0d8ff603c8cd941cfaad74e1fdf50d59f4cc3291906ac6f6c5b8  runtime/web/.next/server/app/app/library/page/app-paths-manifest.json
 cca79e09143f974e5f119e0c63395323712e94ccddd2641cb9243084ec624b1d  runtime/web/.next/static/chunks/2pahci717_e83.js
 cd4912bc1351ff1cef0a009e278bd5493a400656538a7a084b607e887c3aeba6  runtime/web/.next/server/app/apple-icon.png.meta
 cd8db90cd950e26bc8761f65d323588bd5cd112d326d6d322bc7c8ea86771215  runtime/web/.next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2
-cda86f76e22d335ac99809eff1df6765f6639daafce68caed659941658e778af  runtime/api/chunks/sv-h2jb7wm5.js
+cdc3159271070f2851aa9216677958ca7bc48266f6b1e6cb9f3b07889ebd694c  runtime/api/apps/api/src/routes/library.js
 cdd3d775894c55d7b44f4da3a2a0ac5123f0a2c5f05b93b1a86dc773ca26e8f6  runtime/web/.next/server/app/app/library/page.js
 cdd4eef24104fa67175d164941369dc98d5004dad6f7af54b03891bc7705eef8  runtime/web/.next/server/chunks/ssr/_00klymxs6yd-l._.js
 cde1fc6d5d01a8399363783071ca0b5d001bdf4d2bfd6ba1e341383fa0f7734c  runtime/web/.next/server/app/app/messages.segments/_tree.segment.rsc
@@ -679,6 +681,7 @@ d72bc99f06cef7f8800c84cbd9c09f77ce697cdbf72e70f312412aad2a4cf24d  runtime/web/.n
 d7eac103e657373ca063f0f5e0bf8352c317886b5f8562a23173742a5379f487  runtime/web/.next/server/app/app/liked/page_client-reference-manifest.js
 d81bc37b98a2f678d0181aabcc02a6348824addc6f9f0ee11bc46c71a67ddfdb  runtime/web/.next/server/app/_not-found.segments/_tree.segment.rsc
 d848979839a600f886bf3f4037a27454534ace6cbfcd9e106e499750e313df74  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_1s-278mljfsrt.js
+d91f64e155c5a29d8837a0d2f1af243f2337e941f6c140622f9214278eb1ee0d  runtime/api/chunks/sv-1ty07b3p.js
 d9d1c99a0854b1d07ad44dfeecccbbe31a19314fdfb68c9d7fca147333c9749b  runtime/web/.next/server/app/app/offline.rsc
 d9e36a2f5155e68e56ba1e0e2dc7b4b252ef120858ef30e5bebb2064b7912836  runtime/web/.next/server/app/app/history/page/next-font-manifest.json
 da541514b61cd1627027353348be4c45bd94160ccd69885f685eb5c53e28bef3  runtime/web/.next/server/app/app/offline/page.js
@@ -709,7 +712,6 @@ e33924a87853f563265f3418d288328fa5889663a39cbc683beb21edab89d28e  runtime/web/.n
 e34bdfbba523f12637cfb524d297d1037e87b034fccfcdc2d3397ad20fde57a2  runtime/web/.next/server/chunks/ssr/apps_web_src_app_oauth_authorize_page_tsx_0ofa6v5vekupt._.js
 e3aa548665261e1fb0c92231c7670209a4e547a69bd8dd61213d4035cb5cdbd1  runtime/web/.next/server/app/overlay/[handle]/page/build-manifest.json
 e3b3a4e81dd284386f45087daeb5099a7f13b51a2ae154cd70f0bb5bdea74c94  runtime/web/.next/server/chunks/ssr/07co_next_dist_esm_build_templates_app-page_1dh_gj0i-wnl5.js
-e41a634def9c0069109cdb4bf7405f7608cc3622bea7b0fa5d6a0a28a6fc811f  runtime/api/apps/api/src/routes/lyrics.js
 e4a4c547bc04fe9f74449786562be7cb69174fc6d0e44b21576eb72e80f95d9e  runtime/web/.next/server/app/app/history.meta
 e4bd095c1cd1f90f87a2e8a0687076d901758d47de688103471925b023ce71f7  runtime/web/.next/server/app/app/album/[id]/opengraph-image/route/build-manifest.json
 e4bd095c1cd1f90f87a2e8a0687076d901758d47de688103471925b023ce71f7  runtime/web/.next/server/app/app/artist/[id]/opengraph-image/route/build-manifest.json
@@ -736,12 +738,12 @@ e96e120dd8e4ae7f5c12a0e9695e528fd90b9b885af3e592cd2695ba972bebe1  runtime/web/.n
 e9d411ec96e163d8d45a34d871581715c96ab1f0c3d99b6bfdeb40f546381b51  runtime/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_app_stats_page_actions_mjs_10c5isetbhohs._.js
 ea0778e67b856ed81788e40a22d911510b8c78e6ec719f7d23ede022df7d1b9f  runtime/web/.next/server/chunks/ssr/apps_web_src_app_overlay_[handle]_page_tsx_019a1ohgaa_is._.js
 eb70ee787489e23fe592a2f23c177594dee16da51a94f2616c83439c454a5de3  runtime/web/.next/server/app/login/page.js.nft.json
+eb8dbc3c971a5fd2655aee01dcb72b82e2eb1d068360bb3de16c4fb4eede9ddd  runtime/api/chunks/sv-q4yeyfsr.js
 ebcc4919ca90e71e37f2110cc641e0c94c1059294a2d587e44d8feede79aadd9  runtime/web/.next/server/app/login.segments/login/__PAGE__.segment.rsc
 ec137d1f075ec9b1b8f1328804a16b25a84fab4761311c4dcb7ad1d758578df5  runtime/web/.next/server/app/oauth/authorize.html
 ec141d9b976230342f964ad3cda83bbbb060935926b49ffc8ae81f93f5c8628b  runtime/web/.next/server/app/app/jam/page/app-paths-manifest.json
 ec8507fa37a88921da2f0b50bd6621edfc215a3cf227519a1fede011441c2e56  runtime/web/.next/server/app/app/liked/page.js.nft.json
 eda70587b157cb2183a5f8eee72f569775f21074a98de63b605dfcb135819c69  runtime/web/.next/server/app/manifest.webmanifest/route.js.nft.json
-ef5cf99859a53e08d49001b771827d850a5fa56deeda8d976669f79ec5bf7d27  runtime/api/chunks/sv-kn155qjq.js
 efbe3bca192268352d0fe4db5d598c736ef277291a06b3206042f9aeb7cdc60f  runtime/web/.next/server/app/admin.segments/admin/__PAGE__.segment.rsc
 f0c1a6408b26493a12ecddc6e51f39250606f00ee2fe8cfc9954eea5dbc6a3f8  runtime/web/.next/server/chunks/ssr/apps_web__next-internal_server_app_app_charts_page_actions_mjs_1b_sjh_w0khmh._.js
 f0c48935df005e8d99786654d4dfb871d0e34094fcb9ce3cfe30d7253f406ec5  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1h89hs__4ngf7._.js
@@ -761,7 +763,6 @@ f5f420fc51f81b04ba0cec02597922c89f28cad00e7417be3f25e68e2fd3a373  runtime/web/.n
 f62f83d80175362e1928cea02eecef946c8336484f3315236bb99824eaec01a6  runtime/web/.next/server/app/app/category/[slug]/page.js
 f6d49ad3d8be628f3b03adbd9c94b114eafe6a55a8f15a70c534ab870632aafe  runtime/web/.next/server/app/app/album/[id]/page/build-manifest.json
 f6e3d2ff55f328aed430b729bb593e4266340428b9f550c6b378da73bb41bf8e  runtime/web/.next/static/chunks/3qidwu6nh8g0v.css
-f7b02fc62173e7959a35dca572602d1b6abd1d812de14344d526c396b2ede7ce  runtime/api/chunks/sv-hrn18dvd.js
 f80041a02fb0d6f7d3006642eadbb231c5a7120f90662c17b6ac84aeb6413c9a  runtime/web/.next/static/chunks/turbopack-27u243h3tbor7.js
 f88ae94fbad5d3daa47961cc1a7725ccc610488acfa08e406c2c6de96236a871  runtime/web/.next/server/app/app/sync/page.js.nft.json
 f903935e7e457225b1cbdb0a9252fc6294dda084a265559d26ba60fde98b0d61  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__00j7nx83dlmdf._.js
@@ -782,7 +783,6 @@ fd2f7b16adf6dea304d081bfb7a6010d132373a4ed59a89f48d832658da5d8ee  runtime/web/.n
 fdb1ff3acc8678174e012d3e64d5331dab9233fa661984a2c5a47fefa6002964  runtime/web/.next/server/app/download/page/build-manifest.json
 fdc1a35f924c6e709de86805b8f6cbb98e911806e65d34f1e833e014c85be85b  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__1ig1r01ba1vpj._.js
 fde31a21d1aff996c4b1ee8da70c142f31ce7edc93e86671600471695e5e0966  runtime/web/.next/server/chunks/ssr/[root-of-the-server]__0k4fk9mbvtin-._.js
-fe408dcc3ed245313de46f92a84775dd3fa680d71f730d881289402bf5ac3915  runtime/api/chunks/sv-7tsxyx2z.js
 ff2ce31c726ff910978da0920e12aa239e7a9b14968f34f6f6e28d135f3f3fa4  runtime/web/.next/server/app/app.segments/app/__PAGE__.segment.rsc
 ffc15b14523dd48fee77cd92398b81002aa619f582673cebe2207a802c9fc4b6  runtime/web/.next/server/app/_global-error.segments/_tree.segment.rsc
 fff9b8abf406120324891c3d543bdf3ad8eda8ff178e2fe35a97c631aa007a48  runtime/web/.next/server/app/overlay/[handle]/page.js.nft.json
