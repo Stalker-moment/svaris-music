@@ -1,6 +1,7 @@
 {
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
   "/app/album/[id]/opengraph-image/route": "/app/album/[id]/opengraph-image",
   "/app/album/[id]/page": "/app/album/[id]",
   "/app/artist/[id]/opengraph-image/route": "/app/artist/[id]/opengraph-image",
