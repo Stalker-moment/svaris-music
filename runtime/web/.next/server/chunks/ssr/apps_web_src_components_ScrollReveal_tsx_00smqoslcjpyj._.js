@@ -1,0 +1,3 @@
+module.exports=[66863,a=>{"use strict";var b=a.i(78761),c=a.i(24118);a.s(["ScrollReveal",0,function({children:a,className:d="",delayMs:e=0,direction:f="up"}){let g=(0,c.useRef)(null),[h,i]=(0,c.useState)(!1);return(0,c.useEffect)(()=>{let a=g.current;if(!a)return;if("u"<typeof IntersectionObserver)return void i(!0);let b=new IntersectionObserver(a=>{for(let c of a)c.isIntersecting&&(i(!0),b.unobserve(c.target))},{threshold:.12,rootMargin:"0px 0px -36px 0px"});return b.observe(a),()=>b.disconnect()},[]),(0,b.jsx)("div",{ref:g,"data-dir":f,"data-visible":h?"true":"false",style:e>0?{transitionDelay:`${e}ms`}:void 0,className:`svaris-reveal-base ${d}`,children:a})}])}];
+
+//# sourceMappingURL=apps_web_src_components_ScrollReveal_tsx_00smqoslcjpyj._.js.map

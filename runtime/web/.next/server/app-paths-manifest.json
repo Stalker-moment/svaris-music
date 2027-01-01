@@ -45,5 +45,8 @@
   "/oauth/authorize/page": "app/oauth/authorize/page.js",
   "/overlay/[handle]/page": "app/overlay/[handle]/page.js",
   "/page": "app/page.js",
-  "/status/page": "app/status/page.js"
+  "/privacy/page": "app/privacy/page.js",
+  "/security/page": "app/security/page.js",
+  "/status/page": "app/status/page.js",
+  "/terms/page": "app/terms/page.js"
 }

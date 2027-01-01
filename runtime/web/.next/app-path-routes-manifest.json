@@ -45,5 +45,8 @@
   "/oauth/authorize/page": "/oauth/authorize",
   "/overlay/[handle]/page": "/overlay/[handle]",
   "/page": "/",
-  "/status/page": "/status"
+  "/privacy/page": "/privacy",
+  "/security/page": "/security",
+  "/status/page": "/status",
+  "/terms/page": "/terms"
 }
