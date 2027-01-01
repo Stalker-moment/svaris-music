@@ -1,6 +1,9 @@
 {
   "version": 1,
   "functions": {
+    "/app/album/[id]/opengraph-image": {},
+    "/app/artist/[id]/opengraph-image": {},
+    "/app/collection/[id]/opengraph-image": {},
     "/app/playlist/[id]/opengraph-image": {},
     "/app/track/[id]/opengraph-image": {},
     "/app/user/[handle]/opengraph-image": {}

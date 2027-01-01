@@ -1,0 +1,3 @@
+{
+  "/app/collection/[id]/opengraph-image/route": "app/app/collection/[id]/opengraph-image/route.js"
+}

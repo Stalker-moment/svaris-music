@@ -31,12 +31,28 @@
       "namedRegex": "^/app/album/(?<nxtPid>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/app/album/[id]/opengraph-image",
+      "regex": "^/app/album/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/album/(?<nxtPid>[^/]+?)/opengraph\\-image(?:/)?$"
+    },
+    {
       "page": "/app/artist/[id]",
       "regex": "^/app/artist/([^/]+?)(?:/)?$",
       "routeKeys": {
         "nxtPid": "nxtPid"
       },
       "namedRegex": "^/app/artist/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/artist/[id]/opengraph-image",
+      "regex": "^/app/artist/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/artist/(?<nxtPid>[^/]+?)/opengraph\\-image(?:/)?$"
     },
     {
       "page": "/app/category/[slug]",
@@ -61,6 +77,14 @@
         "nxtPid": "nxtPid"
       },
       "namedRegex": "^/app/collection/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/collection/[id]/opengraph-image",
+      "regex": "^/app/collection/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/collection/(?<nxtPid>[^/]+?)/opengraph\\-image(?:/)?$"
     },
     {
       "page": "/app/jam/[code]",
