@@ -79,6 +79,14 @@
       "namedRegex": "^/app/playlist/(?<nxtPid>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/app/playlist/[id]/opengraph-image",
+      "regex": "^/app/playlist/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/playlist/(?<nxtPid>[^/]+?)/opengraph\\-image(?:/)?$"
+    },
+    {
       "page": "/app/track/[id]",
       "regex": "^/app/track/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -87,12 +95,28 @@
       "namedRegex": "^/app/track/(?<nxtPid>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/app/track/[id]/opengraph-image",
+      "regex": "^/app/track/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/app/track/(?<nxtPid>[^/]+?)/opengraph\\-image(?:/)?$"
+    },
+    {
       "page": "/app/user/[handle]",
       "regex": "^/app/user/([^/]+?)(?:/)?$",
       "routeKeys": {
         "nxtPhandle": "nxtPhandle"
       },
       "namedRegex": "^/app/user/(?<nxtPhandle>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/app/user/[handle]/opengraph-image",
+      "regex": "^/app/user/([^/]+?)/opengraph\\-image(?:/)?$",
+      "routeKeys": {
+        "nxtPhandle": "nxtPhandle"
+      },
+      "namedRegex": "^/app/user/(?<nxtPhandle>[^/]+?)/opengraph\\-image(?:/)?$"
     },
     {
       "page": "/overlay/[handle]",

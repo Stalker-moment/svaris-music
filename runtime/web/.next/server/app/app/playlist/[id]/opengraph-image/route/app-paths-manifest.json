@@ -1,0 +1,3 @@
+{
+  "/app/playlist/[id]/opengraph-image/route": "app/app/playlist/[id]/opengraph-image/route.js"
+}
