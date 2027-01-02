@@ -39,6 +39,13 @@ cd runtime/web && bun install --production && PORT=3000 bun run start
 ## Integrity Verification
 Every chunk inside `runtime/` is hashed in `runtime/manifest.sha256`.
 
+## Open Source Credits
+Svaris builds on open-source software, fonts, native media engines, and community catalogs including **Bun**, **Hono**, **YouTube.js**, **postgres**, **jose**, **Zod**, **Next.js**, **React**, **Zustand**, **TanStack Virtual**, **Lucide**, **Tailwind CSS**, **Flutter**, **media_kit** (`libmpv` / `FFmpeg`), **Plus Jakarta Sans**, **Instrument Serif**, **JetBrains Mono**, **LRCLIB**, **Better Lyrics**, **SimpMusic**, **MusicBrainz**, **Wikipedia**, **Internet Archive**, and **Radio Paradise**.
+
+Full versions, SPDX licenses, authors, LGPL notices, and upstream links:
+- Repository notice: [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)
+- Public web page: [https://svaris.my.id/licenses](https://svaris.my.id/licenses)
+
 ---
 
 *Copyright © 2027 Svaris. All Rights Reserved — Proprietary License.*

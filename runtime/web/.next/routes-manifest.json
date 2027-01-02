@@ -315,6 +315,12 @@
       "namedRegex": "^/icon\\.png(?:/)?$"
     },
     {
+      "page": "/licenses",
+      "regex": "^/licenses(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/licenses(?:/)?$"
+    },
+    {
       "page": "/login",
       "regex": "^/login(?:/)?$",
       "routeKeys": {},

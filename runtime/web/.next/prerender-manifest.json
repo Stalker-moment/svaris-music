@@ -5,7 +5,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 81881,
+      "htmlSize": 82181,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -710,7 +710,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 17884,
+      "htmlSize": 17948,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -757,6 +757,34 @@
       "initialRevalidateSeconds": false,
       "srcRoute": "/icon.png",
       "dataRoute": null,
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
+    "/licenses": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 176091,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/licenses",
+      "dataRoute": "/licenses.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -858,7 +886,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 41453,
+      "htmlSize": 41689,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -886,7 +914,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 37203,
+      "htmlSize": 37439,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -942,7 +970,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 43014,
+      "htmlSize": 43263,
       "experimentalBypassFor": [
         {
           "type": "header",

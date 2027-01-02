@@ -40,6 +40,7 @@
   "/developers/page": "app/developers/page.js",
   "/download/page": "app/download/page.js",
   "/icon.png/route": "app/icon.png/route.js",
+  "/licenses/page": "app/licenses/page.js",
   "/login/page": "app/login/page.js",
   "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js",
   "/oauth/authorize/page": "app/oauth/authorize/page.js",

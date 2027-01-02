@@ -18,3 +18,10 @@ STRICTLY PROHIBITED WITHOUT PRIOR WRITTEN AUTHORIZATION:
 3. Commercial exploitation, resale, SaaS re-hosting, or derivative distribution.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+THIRD-PARTY OPEN SOURCE SOFTWARE:
+Third-party open-source libraries, runtimes, fonts, and dynamically linked native
+media libraries (including MIT, BSD, ISC, Apache-2.0, Unlicense, SIL OFL 1.1, and
+LGPL-2.1+/LGPL-3.0+ components such as libmpv and FFmpeg) are excluded from the
+proprietary restrictions above and remain governed solely by their respective
+upstream licenses. See THIRD_PARTY_NOTICES.md and https://svaris.my.id/licenses.

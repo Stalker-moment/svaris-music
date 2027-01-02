@@ -40,6 +40,7 @@
   "/developers/page": "/developers",
   "/download/page": "/download",
   "/icon.png/route": "/icon.png",
+  "/licenses/page": "/licenses",
   "/login/page": "/login",
   "/manifest.webmanifest/route": "/manifest.webmanifest",
   "/oauth/authorize/page": "/oauth/authorize",
