@@ -6,4 +6,4 @@
 :HL["/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/assets/hero-studio.jpg","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"aZPohR2n0NKv943Hh3ccq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7YRm3bapVBJXEYlD4eJ6j","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
