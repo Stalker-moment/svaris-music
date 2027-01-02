@@ -1,0 +1,3 @@
+(()=>{"use strict";module.exports=[79273,a=>{let b=(0,a.i(86807).f)("arrow-left",[["path",{d:"m12 19-7-7 7-7",key:"1l729n"}],["path",{d:"M19 12H5",key:"x3x0zl"}]]);a.s(["f",0,b],79273)},44825,a=>{let b=(0,a.i(86807).f)("loader-circle",[["path",{d:"M21 12a9 9 0 1 1-6.219-8.56",key:"13zald"}]]);a.s(["f",0,b],44825)}];})()
+
+//# sourceMappingURL=08fh_lucide-react_dist_esm_icons_1uojvb52z2hmf._.js.map
